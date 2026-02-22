@@ -1,6 +1,6 @@
 {
   "name": "@irv-labs/ngx-responsive-signals",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Signal-based responsive breakpoints for Angular",
   "author": "irv-labs",
   "license": "MIT",
