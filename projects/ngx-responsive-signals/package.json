@@ -1,0 +1,32 @@
+{
+  "name": "@irv-labs/ngx-responsive-signals",
+  "version": "1.0.0",
+  "description": "Signal-based responsive breakpoints for Angular",
+  "author": "irv-labs",
+  "license": "MIT",
+  "keywords": [
+    "angular",
+    "responsive",
+    "breakpoints",
+    "signals",
+    "angular-signals",
+    "ngx",
+    "viewport",
+    "media-query"
+  ],
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0",
+    "@angular/core": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@angular/common": {
+      "optional": false
+    },
+    "@angular/core": {
+      "optional": false
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}
